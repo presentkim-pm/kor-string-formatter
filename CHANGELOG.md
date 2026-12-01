@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 (2026-12-01)
+
+### ✨ Features
+- Added `Josa`, a Korean particle helper: `Josa::attach()`, `Josa::pick()` and `Josa::hasBatchim()`.
+  It supports `은/는`, `은(는)` and `(으)로` formats, the `ㄹ` rule of `(으)로`, digits and Latin letters,
+  and ignores Minecraft format codes and trailing symbols.
+- Requires `ext-mbstring`.
+
 ## 2.0.0 (2026-11-27)
 
 The Poggit virion version for the original [pmmp/PocketMine-MP](https://github.com/pmmp/PocketMine-MP) 5.x is kept on the
